@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Weather Monitoring</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>IoT Weather Monitoring</h1><p>Alger — station simulée (Open-Meteo)</p></header>
+  <main>
+    <section class="card" id="current">
+      <h2>Mesure actuelle</h2>
+      <div class="values">
+        <div><span id="temp">--</span><small>°C</small><label>Température</label></div>
+        <div><span id="hum">--</span><small>%</small><label>Humidité</label></div>
+      </div>
+      <p id="time">Aucune mesure</p>
+      <button id="fetchBtn">Fetch Now</button>
+      <p id="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>Dernières 24 heures</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date / heure</th><th>Température (°C)</th><th>Humidité (%)</th><th></th></tr></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
